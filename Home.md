@@ -10,6 +10,8 @@ On this Wiki you'll find a collection of class notes, references and documentati
 
 - [Setting up your local project](project-setup)
 - [Running a Local Web Server](web-servers)
-- [coding-style](coding-style.md)
 - ["feature branch" workflow](feature-branch-workflow)
+
+- [coding-style](coding-style.md)
+- [datasets](datasets)
 - [The Myth of Writing Code from "Scratch"](js-libraries)
