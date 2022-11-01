@@ -7,8 +7,9 @@ On this Wiki you'll find a collection of class notes, references and documentati
 
 - [class syllabus](https://netart.rocks/uchicago/artware/syllabus.pdf) + [prerequisites](prerequisites) + [required materials](class-materials)
 - [A Brief Introduction to Artware (Software Art)](artware)
+
 - [Setting up your local project](project-setup)
 - [Running a Local Web Server](web-servers)
-- [Working on Tasks](collaborative-workflow)
+- [coding-style](coding-style.md)
+- ["feature branch" workflow](feature-branch-workflow)
 - [The Myth of Writing Code from "Scratch"](js-libraries)
-
